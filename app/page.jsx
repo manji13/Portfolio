@@ -168,4 +168,4 @@ const Home = () => {
   )
 }
 
-export default Home;
+export { default } from "@/components/PortfolioHome";
